@@ -6,3 +6,4 @@ httpx>=0.27,<1.0
 scikit-learn==1.6.1  
 pandas
 streamlit
+requests
