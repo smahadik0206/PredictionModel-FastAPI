@@ -1,7 +1,12 @@
 import streamlit as st
 import requests
 
-API_URL = "http://127.0.0.1:8000/predict" 
+import os
+ 
+API_URL = os.getenv(
+    "API_URL",
+    "http://127.0.0.1:8001/predict"
+)
 
 st.title("Insurance Premium Category Predictor")
 st.markdown("Enter your details below:")
